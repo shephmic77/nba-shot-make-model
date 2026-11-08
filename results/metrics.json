@@ -1,0 +1,79 @@
+{
+  "shots_by_season": {
+    "2021-22": 216722,
+    "2022-23": 217218,
+    "2023-24": 218701,
+    "2024-25": 219527,
+    "2025-26": 219160
+  },
+  "selected_settings": {
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 200
+  },
+  "settings_tried": [
+    {
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 200,
+      "2023-24": 0.6337548901605062,
+      "2024-25": 0.6331600942107428,
+      "mean": 0.6334574921856245
+    },
+    {
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 200,
+      "2023-24": 0.6338183253012273,
+      "2024-25": 0.6332148877798242,
+      "mean": 0.6335166065405258
+    },
+    {
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 500,
+      "2023-24": 0.6340985827036212,
+      "2024-25": 0.6333381129933227,
+      "mean": 0.6337183478484719
+    }
+  ],
+  "validation_log_loss": {
+    "2023-24": {
+      "Constant make rate": 0.6919045199696948,
+      "Logistic regression": 0.6448122195501752,
+      "Shot details only": 0.6359344448172474,
+      "+ game situation": 0.6353844579515395,
+      "+ player and defense history": 0.6337548901605062
+    },
+    "2024-25": {
+      "Constant make rate": 0.6910147124471635,
+      "Logistic regression": 0.6436420318386231,
+      "Shot details only": 0.6360478711589677,
+      "+ game situation": 0.6355256421211074,
+      "+ player and defense history": 0.6331600942107428
+    }
+  },
+  "test_season": "2025-26",
+  "test_log_loss": {
+    "Constant make rate": 0.6914701399446174,
+    "Logistic regression": 0.6441990329670741,
+    "Shot details only": 0.6367460274838761,
+    "+ game situation": 0.6362409533989656,
+    "+ player and defense history": 0.6336637157215261
+  },
+  "test_auc": 0.6698763492055559,
+  "test_brier": 0.22250961549154633,
+  "test_mean_predicted": 0.4728533041336177,
+  "test_actual_make_rate": 0.4710120459937945,
+  "improvement_over_constant_95ci": [
+    0.05635492012314957,
+    0.059263389316551035
+  ],
+  "history_gain_over_shot_details_95ci": [
+    0.002742609388036299,
+    0.0034725953372412538
+  ],
+  "shuffled_feature_importance": {
+    "Shot location": 0.06720861355171437,
+    "Shot type": 0.0610432215236163,
+    "Shooter history": 0.004266205956724556,
+    "Game situation": 0.0014645802869034386,
+    "Opponent history": 0.0009747157710617849
+  }
+}

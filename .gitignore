@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+
+# Downloaded by src/download_data.py
+data/raw/
