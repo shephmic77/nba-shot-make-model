@@ -97,3 +97,7 @@ Shot logs for 2021-22 through 2025-26 come from the public [shufinskiy/nba_data]
 ## AI assistance
 
 I used AI tools, including Claude, as coding and analysis assistants. I reviewed the results and can explain the modeling decisions.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Data from outside sources keeps its original terms.
