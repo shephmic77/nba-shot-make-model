@@ -2,6 +2,8 @@
 
 How likely is an NBA shot to go in, given how and where it was taken and who took it? This project predicts that probability from about 1.09 million real shots across five seasons, then uses the model to find the league's best shot makers.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=shotmake)
+
 **Result:** on the 2025-26 season, which the model never trained on, it reached a **log loss of 0.6337**. That's **8.4% better** than always predicting the league-average make rate.
 
 ![Best shot makers of 2025-26](results/charts/top_shot_makers.png)
